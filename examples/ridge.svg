@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<title>Маршрут и профиль высоты</title>
+<rect width="1000" height="420" rx="22" fill="#f6f2e9"/>
+<path d="M494 36V384M540 94H944M540 215H944M540 336H944" stroke="#d6d4c6"/>
+<g font-family="sans-serif" font-size="18" fill="#163b3d">
+<text x="48" y="55" font-weight="bold">МАРШРУТ</text>
+<text x="540" y="55" font-weight="bold">ПРОФИЛЬ</text>
+<polyline points="59.50,327.92 105.23,315.38 114.38,277.73 141.82,265.19 123.52,227.55 150.96,215.00 187.55,177.36 224.13,189.91 260.72,152.27 251.57,127.17 288.16,102.08 324.74,114.62 333.89,139.72 370.48,152.27 379.62,189.91 434.50,215.00" fill="none" stroke="#087b6a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="59.50" cy="327.92" r="8" fill="#184aab" stroke="white" stroke-width="2"/>
+<circle cx="434.50" cy="215.00" r="8" fill="#d04e16" stroke="white" stroke-width="2"/>
+<text x="48" y="385">5.37 км</text>
+<text x="434" y="385" text-anchor="end"><tspan fill="#184aab">старт</tspan>  ·  <tspan fill="#d04e16">финиш</tspan></text>
+<text x="944" y="55" text-anchor="end">1004–1202 м</text>
+<path d="M540.00,336.00 L571.61,315.22 M571.61,315.22 L597.42,276.11 M597.42,276.11 L617.53,270.00 M617.53,270.00 L645.42,222.33 M645.42,222.33 L665.53,182.00 M665.53,182.00 L700.51,179.56 M700.51,179.56 L726.28,204.00 M726.28,204.00 L761.26,125.78 M761.26,125.78 L779.06,98.89 M779.06,98.89 L808.63,94.00 M808.63,94.00 L834.40,133.11 M834.40,133.11 L852.20,151.44 M852.20,151.44 L877.97,189.33 M877.97,189.33 L903.79,246.78 M903.79,246.78 L944.00,277.33" fill="none" stroke="#c75525" stroke-width="4" stroke-linecap="round"/>
+<text x="540" y="385">↑ 218 м   ↓ 170 м</text>
+<text x="944" y="385" text-anchor="end">покрытие 100%</text></g></svg>

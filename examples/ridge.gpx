@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Waypoint Weaver" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Условный перевал</name>
+    <trkseg>
+      <trkpt lat="43.200" lon="76.900"><ele>1004</ele></trkpt>
+      <trkpt lat="43.201" lon="76.905"><ele>1021</ele></trkpt>
+      <trkpt lat="43.204" lon="76.906"><ele>1053</ele></trkpt>
+      <trkpt lat="43.205" lon="76.909"><ele>1058</ele></trkpt>
+      <trkpt lat="43.208" lon="76.907"><ele>1097</ele></trkpt>
+      <trkpt lat="43.209" lon="76.910"><ele>1130</ele></trkpt>
+      <trkpt lat="43.212" lon="76.914"><ele>1132</ele></trkpt>
+      <trkpt lat="43.211" lon="76.918"><ele>1112</ele></trkpt>
+      <trkpt lat="43.214" lon="76.922"><ele>1176</ele></trkpt>
+      <trkpt lat="43.216" lon="76.921"><ele>1198</ele></trkpt>
+      <trkpt lat="43.218" lon="76.925"><ele>1202</ele></trkpt>
+      <trkpt lat="43.217" lon="76.929"><ele>1170</ele></trkpt>
+      <trkpt lat="43.215" lon="76.930"><ele>1155</ele></trkpt>
+      <trkpt lat="43.214" lon="76.934"><ele>1124</ele></trkpt>
+      <trkpt lat="43.211" lon="76.935"><ele>1077</ele></trkpt>
+      <trkpt lat="43.209" lon="76.941"><ele>1052</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
